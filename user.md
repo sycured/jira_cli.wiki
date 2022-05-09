@@ -34,7 +34,7 @@ Get account id from email_address
 
 ## get_user_groups
 
-Aliases: `gg`, `gug`, `get-groups`, `get-user-groups`
+Aliases: `gg`, `gug`, `get_groups`, `get-groups`, `get-user-groups`
 
 Get user groups
 
