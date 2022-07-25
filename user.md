@@ -1,6 +1,11 @@
 ## create
 
-Aliases: `au`, `add_user`, `add-user`, `c`
+Aliases:
+
+- `au`
+- `add_user`
+- `add-user`
+- `c`
 
 Create a new user
 
@@ -11,7 +16,11 @@ Create a new user
 
 ## delete
 
-Aliases: `d`, `del`, `rm`
+Aliases:
+
+- `d`
+- `del`
+- `rm`
 
 ⚠️ Delete a user
 
@@ -24,7 +33,10 @@ Aliases: `d`, `del`, `rm`
 
 ## get_account_id
 
-Aliases: `gai` , `get-account-id`
+Aliases:
+
+- `gai`
+- `get-account-id`
 
 Get account id from email_address
 
@@ -34,7 +46,13 @@ Get account id from email_address
 
 ## get_user_groups
 
-Aliases: `gg`, `gug`, `get_groups`, `get-groups`, `get-user-groups`
+Aliases:
+
+- `gg`
+- `gug`
+- `get_groups`
+- `get-groups`
+- `get-user-groups`
 
 Get user groups
 

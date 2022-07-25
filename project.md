@@ -19,7 +19,10 @@ jira_cli project create_project -h
 
 ## delete_project
 
-Aliases: `destroy` , `destroy_project`
+Aliases:
+
+- `destroy`
+- `destroy_project`
 
 ⚠️ Delete a project
 
@@ -31,7 +34,10 @@ Aliases: `destroy` , `destroy_project`
 
 ## get_id
 
-Aliases: `gi` , `get-id`
+Aliases:
+
+- `gi`
+- `get-id`
 
 Get project id
 
@@ -41,7 +47,10 @@ Get project id
 
 ## list_features
 
-Aliases: `lf` , `list-features`
+Aliases:
+
+- `lf`
+- `list-features`
 
 List project features
 
@@ -51,7 +60,10 @@ List project features
 
 ## list_versions
 
-Aliases: `lv` , `list-versions`
+Aliases:
+
+- `lv`
+- `list-versions`
 
 List project versions
 
@@ -61,7 +73,10 @@ List project versions
 
 ## new_version
 
-Aliases: `nv` , `new-version`
+Aliases:
+
+- `nv`
+- `new-version`
 
 Create a version for a project
 
@@ -72,7 +87,10 @@ Create a version for a project
 
 ## set_feature_state
 
-Aliases: `sfs` , `set-feature-state`
+Aliases:
+
+- `sfs`
+- `set-feature-state`
 
 Set project feature state
 

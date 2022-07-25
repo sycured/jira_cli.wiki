@@ -28,7 +28,9 @@ Check if a new version is available
 
 Generate an auto-completion file for your shell
 
-Aliases: `g` , `gen`
+Aliases:
+- `g`
+- `gen`
 
 | argument | specific list of values |
 |:--------:|:-----------------------:|
@@ -47,6 +49,10 @@ For example to generate zsh auto-completion and save it to a file:
 jira_cli generate zsh > ~/.zsh/completion/_jira_cli
 ```
 
+### [[ group ]]
+
+Alias: `gr`
+
 ### [[ issue ]]
 
 Alias: `i`
@@ -64,8 +70,12 @@ List available labels for the global label field
 
 ### [[ project ]]
 
-Aliases: `p` , `proj`
+Aliases:
+- `p`
+- `proj`
 
 ### [[ user ]]
 
-Aliases: `u` , `usr`
+Aliases:
+- `u`
+- `usr`

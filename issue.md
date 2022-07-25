@@ -1,6 +1,7 @@
 ## add_label
 
 Aliases:
+
 - `al`
 - `add-label`
 
@@ -12,6 +13,7 @@ Add a label to an issue
 |   `label`   |       `JIRA_LABEL`        |                                   |
 
 ### How to add the same label to multiples issues
+
 ```shell
 export JIRA_LABEL=Security
 jira_cli issue add_label SYY-1025,SYY-1026,SYY-1030,SYY-1035
@@ -20,6 +22,7 @@ jira_cli issue add_label SYY-1025,SYY-1026,SYY-1030,SYY-1035
 ## add_version
 
 Aliases:
+
 - `av`
 - `add-version`
 
@@ -36,6 +39,19 @@ Add version to an issue
 export JIRA_VERSION_NAME=v1.0.0
 jira_cli issue add_version SYY-1025,SYY-1026,SYY-1030,SYY-1035
 ```
+
+## add_vote
+
+Aliases:
+
+- `avo`
+- `add-vote`
+
+Add a vote to an issue
+
+|  argument   |
+|:-----------:|
+| `issue_key` |
 
 ## create
 
@@ -56,15 +72,99 @@ To have the list of `issue_priority`, you have to use: `jira_cli issue list_prio
 
 The default value for `issue_priority` is the one defined in Jira.
 
+## create_link_type
+
+Aliases:
+
+- `clt`
+- `create-link-type`
+
+Create a link type
+
+| argument  |
+|:---------:|
+|  `name`   |
+| `outward` |
+| `inward`  |
+
+## delete
+
+Aliases:
+
+- `d`
+- `del`
+- `rm`
+
+Delete an issue
+
+|     argument      | required |
+|:-----------------:|:--------:|
+|    `issue_key`    |    x     |
+| `delete_subtasks` |    x     |
+
+## delete_link_type
+
+Aliases:
+
+- `dlt`
+- `delete-link-type`
+
+Delete a link type
+
+| argument |
+|:--------:|
+|   `id`   |
+
+## get_link_type
+
+Aliases:
+
+- `glt`
+- `get-link-type`
+
+Get a link type
+
+| argument |
+|:--------:|
+|   `id`   |
+
+## get_transitions
+
+Aliases:
+
+- `gt`
+- `get-transitions`
+- 
+Get transitions
+
+|  argument   |
+|:-----------:|
+| `issue_key` |
+
+## list_link_types
+
+Aliases:
+
+- `llt`
+- `list-link-types`
+
+List issue types
+
 ## list_priorities
 
-Alias: `lp`
+Aliases:
+
+- `lp`
+- `list-priorities`
 
 List issue priorities
 
 ## list_types
 
-Alias: `lt`
+Aliases:
+
+- `lt`
+- `list-types`
 
 List issue types for this project
 
@@ -72,9 +172,23 @@ List issue types for this project
 |:-------------:|
 | `project_key` |
 
+## list_votes
+
+Aliases:
+
+- `lv`
+- `list-votes`
+
+List votes for an issue
+
+|  argument   |
+|:-----------:|
+| `issue_key` |
+
 ## remove_label
 
 Aliases:
+
 - `rl`
 - `remove-label`
 
@@ -95,6 +209,7 @@ jira_cli issue remove_label SYY-1025,SYY-1026,SYY-1030,SYY-1035
 ## remove_version
 
 Aliases:
+
 - `rv`
 - `remove-version`
 
@@ -112,6 +227,19 @@ export JIRA_VERSION_NAME=v1.0.0
 jira_cli issue remove_version SYY-1025,SYY-1026,SYY-1030,SYY-1035
 ```
 
+## remove_vote
+
+Aliases:
+
+- `rvo`
+- `remove-vote`
+
+Remove a vote from an issue
+
+|  argument   |
+|:-----------:|
+| `issue_key` |
+
 ## show_fixversions
 
 Aliases:
@@ -123,3 +251,19 @@ List all fix versions for a specific issue
 |  argument   |
 |:-----------:|
 | `issue_key` |
+
+## update_link_type
+
+Aliases:
+
+- `ult`
+- `update-link-type`
+
+Update a link type
+
+| argument  |
+|:---------:|
+|   `id`    |
+|  `name`   |
+| `outward` |
+| `inward`  |
