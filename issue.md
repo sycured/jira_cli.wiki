@@ -252,6 +252,19 @@ List all fix versions for a specific issue
 |:-----------:|
 | `issue_key` |
 
+## transition
+
+Aliases:
+- `t`
+- `transit`
+
+Performs an issue transition and, if the transition has a screen, updates the fields from the transition screen
+
+|    argument     |
+|:---------------:|
+|   `issue_key`   |
+| `transition_id` |
+
 ## update_link_type
 
 Aliases:
