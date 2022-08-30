@@ -53,6 +53,17 @@ Add a vote to an issue
 |:-----------:|
 | `issue_key` |
 
+## assign
+
+Alias: `a`
+
+Assign an issue to a user
+
+| argument | environment variable name | required |
+|:--------:|:-------------------------:|:--------:|
+| `issue_key` | | x |
+| `account_id` | `JIRA_ASSIGN_ACCOUNT_ID` | x |
+
 ## create
 
 Alias: `c`
@@ -264,6 +275,18 @@ Performs an issue transition and, if the transition has a screen, updates the fi
 |:---------------:|
 |   `issue_key`   |
 | `transition_id` |
+
+## unassign
+
+Aliases:
+- `ua`
+- `una`
+
+The issue is set to unassigned
+
+| argument |
+|:--------:|
+| `issue_key` |
 
 ## update_link_type
 
