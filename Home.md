@@ -4,7 +4,9 @@ Jira_cli is an unofficial Jira CLI written in Rust.
 It's compatible with On-Premise (Server/Datacenter edition) and Cloud.
 
 ## FAQ
+
 [[ Best Practices | Best-Practices ]]
+
 ### Top-level arguments
 **Required for all subcommands**
 
@@ -53,9 +55,13 @@ jira_cli generate zsh > ~/.zsh/completion/_jira_cli
 
 Alias: `gr`
 
+Manage groups of users
+
 ### [[ issue ]]
 
 Alias: `i`
+
+Manage issues
 
 ### labels
 
@@ -68,14 +74,24 @@ List available labels for the global label field
 | `max_results` |     1000      |
 |  `start_at`   |       0       |
 
+### license
+
+Alias: `L`
+
+Show copyright and license
+
 ### [[ project ]]
 
 Aliases:
 - `p`
 - `proj`
 
+Manage projects
+
 ### [[ user ]]
 
 Aliases:
 - `u`
 - `usr`
+
+Manage users
